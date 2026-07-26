@@ -78,4 +78,4 @@ end
 
 gem "devise", "~> 5.0"
 
-gem "pagy", "~> 43.5"
+gem "pagy", "~> 43.6"
