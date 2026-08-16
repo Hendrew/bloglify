@@ -72,7 +72,7 @@ group :test do
   gem "database_cleaner-active_record", "~> 2.2"
   gem "factory_bot_rails", "~> 6.5"
   gem "faker", "~> 3.8"
-  gem "selenium-webdriver", "~> 4.45"
+  gem "selenium-webdriver", "~> 4.47"
   gem "shoulda-matchers", "~> 8.0"
 end
 
